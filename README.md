@@ -200,7 +200,7 @@
 
 
 
-软件介绍：[https://mp.weixin.qq.com/s/WtVJFaOAz9ivAJitkGw_dw](https://mp.weixin.qq.com/s/Z5MDZ7fIYPu-nQhr_K2V4w)
+官网介绍：[https://www.ajaxc.top/WeChatExport/Default](https://www.ajaxc.top/WeChatExport/Default)
 
 蓝奏云下载地址: [https://wwbfc.lanzoue.com/b019vnuo1g](https://wwbfc.lanzoue.com/b019vy4p0b) 密码:66888
  
