@@ -6,8 +6,7 @@
 <p align="center">
 <img width="440" height="300" alt="0" src="https://github.com/user-attachments/assets/38fa23a2-f2c1-4a07-9dda-b6c79e939047" />
 </p>
-<img width="1920" height="1033" alt="1" src="https://github.com/user-attachments/assets/d835b8d5-9071-4d5a-aa82-81a081054484" />
-
+<img width="1857" height="978" alt="image" src="https://github.com/user-attachments/assets/09ecc824-b00d-446f-a1e6-a27cf019cbeb" />
 
 ## 
 
@@ -97,10 +96,7 @@
 
 - 可单独下载文章中的**图片或音频**
 - 非常适合小说音频、摄影账号、素材收集等场景
-
-<img width="1920" height="1032" alt="6" src="https://github.com/user-attachments/assets/0e2ff128-67fe-4703-bf54-de3ac065e190" />
-
-
+<img width="1857" height="978" alt="image" src="https://github.com/user-attachments/assets/db6fd503-2dfb-4fc4-a2ad-e327a6715c5c" />
 
 * * *
 
@@ -200,7 +196,7 @@
 
 
 
-官网介绍：[https://www.ajaxc.top/WeChatExport/Default](https://www.ajaxc.top/WeChatExport/Default)
+官网地址：[https://www.ajaxc.top/WeChatExport/Default](https://www.ajaxc.top/WeChatExport/Default)
 
 蓝奏云下载地址: [https://wwbfc.lanzoue.com/b019vnuo1g](https://wwbfc.lanzoue.com/b019vy4p0b) 密码:66888
  
